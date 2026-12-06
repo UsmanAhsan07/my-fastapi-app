@@ -12,6 +12,11 @@ class Student(BaseModel):
     umer: int
     course: str
 
+@app.get("/")
+def home():
+    return {"message": "Salam! Meri FastAPI Vercel par live hai."}
+
+
 
 # 1. CREATE: Naya student add karna
 @app.post("/add-student")
